@@ -1,0 +1,15 @@
+{
+  "name": "@peakproxy/proxy-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plan proxy traffic, find a network and compare costs offline.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "start": "node cli.mjs",
+    "test": "node --test"
+  }
+}

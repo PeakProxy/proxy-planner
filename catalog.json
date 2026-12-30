@@ -1,0 +1,236 @@
+{
+  "version": "2026-12-22.1",
+  "currency": "USD",
+  "plans": [
+    {
+      "id": "residential",
+      "name": "Residential Standard",
+      "category": "Residential",
+      "task": "Compare pages across countries",
+      "description": "Rotate residential IPs by country for high-volume price checks and regional monitoring.",
+      "coverage": "190+ locations",
+      "billing": "GB",
+      "entryRate": "$1/GB",
+      "minGB": 1,
+      "maxGB": 10000,
+      "tiers": [
+        {
+          "minGB": 1,
+          "unitCents": 100
+        },
+        {
+          "minGB": 25,
+          "unitCents": 92
+        },
+        {
+          "minGB": 100,
+          "unitCents": 85
+        },
+        {
+          "minGB": 250,
+          "unitCents": 80
+        },
+        {
+          "minGB": 500,
+          "unitCents": 75
+        }
+      ]
+    },
+    {
+      "id": "premium-residential",
+      "name": "Residential Premium",
+      "category": "Residential",
+      "task": "Target a state, city or ASN",
+      "description": "Target by country, state, city or ASN with configurable sticky sessions for multi-step workflows.",
+      "coverage": "220+ locations",
+      "billing": "GB",
+      "entryRate": "$1.50/GB",
+      "minGB": 1,
+      "maxGB": 2000,
+      "tiers": [
+        {
+          "minGB": 1,
+          "unitCents": 150
+        },
+        {
+          "minGB": 50,
+          "unitCents": 140
+        },
+        {
+          "minGB": 250,
+          "unitCents": 128
+        },
+        {
+          "minGB": 500,
+          "unitCents": 115
+        },
+        {
+          "minGB": 1000,
+          "unitCents": 105
+        }
+      ]
+    },
+    {
+      "id": "isp-rotating",
+      "name": "Rotating ISP",
+      "category": "ISP",
+      "task": "Rotate ISP addresses between visits",
+      "description": "Sample different ISP addresses for independent visits and plan by data transferred.",
+      "coverage": "United States",
+      "billing": "GB",
+      "entryRate": "$1/GB",
+      "minGB": 1,
+      "maxGB": 500,
+      "tiers": [
+        {
+          "minGB": 1,
+          "unitCents": 100
+        },
+        {
+          "minGB": 50,
+          "unitCents": 94
+        },
+        {
+          "minGB": 150,
+          "unitCents": 88
+        },
+        {
+          "minGB": 300,
+          "unitCents": 82
+        }
+      ]
+    },
+    {
+      "id": "isp-dedicated",
+      "name": "Static ISP",
+      "category": "ISP",
+      "task": "Keep the same ISP address",
+      "description": "Keep a consistent ISP address for a project that needs a stable source IP.",
+      "coverage": "20+ locations",
+      "billing": "IP per term",
+      "entryRate": "$3.50/IP/mo"
+    },
+    {
+      "id": "isp-unlimited",
+      "name": "Unlimited ISP",
+      "category": "ISP",
+      "task": "Budget by monthly speed tier",
+      "description": "Plan sustained traffic by monthly speed tier. Throughput and fair use limits apply.",
+      "coverage": "Dedicated speed tiers",
+      "billing": "Mbps per month",
+      "entryRate": "From $90/mo"
+    },
+    {
+      "id": "mobile",
+      "name": "Mobile by GB",
+      "category": "Mobile",
+      "task": "Test mobile networks by traffic volume",
+      "description": "Measure regional pages over carrier networks and budget by transfer volume.",
+      "coverage": "110+ locations",
+      "billing": "GB",
+      "entryRate": "$2/GB",
+      "minGB": 1,
+      "maxGB": 500,
+      "tiers": [
+        {
+          "minGB": 1,
+          "unitCents": 200
+        },
+        {
+          "minGB": 25,
+          "unitCents": 192
+        },
+        {
+          "minGB": 100,
+          "unitCents": 185
+        },
+        {
+          "minGB": 250,
+          "unitCents": 178
+        }
+      ]
+    },
+    {
+      "id": "mobile-ip",
+      "name": "Mobile by IP",
+      "category": "Mobile",
+      "task": "Rent an IP with carrier options",
+      "description": "Plan a carrier-specific test with a rented address. Carrier, rotation and sharing options depend on stock.",
+      "coverage": "10+ locations",
+      "billing": "IP per term",
+      "entryRate": "$80/IP/mo"
+    },
+    {
+      "id": "ipv4-static",
+      "name": "IPv4 by IP",
+      "category": "Datacenter",
+      "task": "Rent IPv4 addresses for an allowlist",
+      "description": "Rent individual IPv4 addresses for staging systems with an IP allowlist.",
+      "coverage": "30+ locations",
+      "billing": "IP per term",
+      "entryRate": "$2/IP/mo"
+    },
+    {
+      "id": "ipv6-static",
+      "name": "IPv6 by IP",
+      "category": "Datacenter",
+      "task": "Rent a set of IPv6 addresses",
+      "description": "Plan a set of IPv6 addresses for testing dual-stack services.",
+      "coverage": "10+ locations",
+      "billing": "IP per term",
+      "entryRate": "$1.50/10 IPs/mo"
+    },
+    {
+      "id": "ipv6-datacenter",
+      "name": "IPv6 by GB",
+      "category": "Datacenter",
+      "task": "Check IPv6 sites by traffic volume",
+      "description": "Estimate traffic for checks against IPv6-enabled destinations.",
+      "coverage": "United States",
+      "billing": "GB",
+      "entryRate": "$0.15/GB",
+      "minGB": 1,
+      "maxGB": 1000,
+      "tiers": [
+        {
+          "minGB": 1,
+          "unitCents": 15
+        },
+        {
+          "minGB": 100,
+          "unitCents": 14
+        },
+        {
+          "minGB": 500,
+          "unitCents": 13
+        }
+      ]
+    },
+    {
+      "id": "datacenter",
+      "name": "IPv4 by GB",
+      "category": "Datacenter",
+      "task": "Run IPv4 checks by traffic volume",
+      "description": "Budget repeatable release checks from an IPv4 hosting network.",
+      "coverage": "United States",
+      "billing": "GB",
+      "entryRate": "$0.60/GB",
+      "minGB": 1,
+      "maxGB": 500,
+      "tiers": [
+        {
+          "minGB": 1,
+          "unitCents": 60
+        },
+        {
+          "minGB": 50,
+          "unitCents": 56
+        },
+        {
+          "minGB": 200,
+          "unitCents": 52
+        }
+      ]
+    }
+  ]
+}
